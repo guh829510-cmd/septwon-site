@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Septwon — Custom n8n Automations, Built for You</title>
+  <meta name="description" content="Done-for-you AI automations on n8n. Describe your repetitive workflow, get a custom automation in 24-48h. One-time $249. You own the workflow." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { brand: { 50:'#eff6ff', 600:'#2563eb', 700:'#1d4ed8', 900:'#1e3a8a' } } } } };
+  </script>
+  <script>
+    // Respect system dark-mode preference
+    if (window.matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.classList.add('dark');
+  </script>
+</head>
+<body class="bg-white text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased">
+
+  <!-- ============================= HERO ============================= -->
+  <header class="relative overflow-hidden">
+    <div class="mx-auto max-w-6xl px-6 pt-24 pb-16 text-center">
+      <p class="mb-4 text-sm font-semibold uppercase tracking-widest text-brand-600">Septwon · AI Automation Lab</p>
+      <h1 class="text-4xl font-extrabold leading-tight sm:text-5xl md:text-6xl">
+        Stop doing the same work<br class="hidden sm:block" /> twice. Ever again.
+      </h1>
+      <p class="mx-auto mt-6 max-w-2xl text-lg text-slate-600 dark:text-slate-400">
+        Describe the repetitive workflow eating your week. We build a custom n8n automation
+        for it — delivered in 24-48 hours. One-time $249. You own the workflow forever.
+      </p>
+      <div class="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
+        <a href="#pricing" class="rounded-xl bg-brand-600 px-8 py-4 text-lg font-semibold text-white shadow-lg shadow-brand-600/25 transition hover:bg-brand-700">
+          Get my automation — $249
+        </a>
+        <a href="#how" class="rounded-xl border border-slate-300 px-8 py-4 text-lg font-semibold dark:border-slate-700">
+          How it works
+        </a>
+      </div>
+      <p class="mt-6 text-sm text-slate-500">Built with n8n + AI. You own the workflow.</p>
+    </div>
+  </header>
+
+  <!-- =========================== BENEFITS =========================== -->
+  <section class="mx-auto max-w-6xl px-6 py-16">
+    <div class="grid gap-8 md:grid-cols-3">
+      <div class="rounded-2xl border border-slate-200 p-8 dark:border-slate-800">
+        <div class="mb-4 text-3xl">⚡</div>
+        <h3 class="mb-2 text-xl font-bold">Delivered in 24-48h</h3>
+        <p class="text-slate-600 dark:text-slate-400">No discovery calls, no 6-week projects. Answer 4 questions, get a working automation.</p>
+      </div>
+      <div class="rounded-2xl border border-slate-200 p-8 dark:border-slate-800">
+        <div class="mb-4 text-3xl">🔑</div>
+        <h3 class="mb-2 text-xl font-bold">You own everything</h3>
+        <p class="text-slate-600 dark:text-slate-400">The n8n workflow JSON is yours — export it, modify it, host it anywhere. No lock-in.</p>
+      </div>
+      <div class="rounded-2xl border border-slate-200 p-8 dark:border-slate-800">
+        <div class="mb-4 text-3xl">🧠</div>
+        <h3 class="mb-2 text-xl font-bold">AI inside, not hype</h3>
+        <p class="text-slate-600 dark:text-slate-400">Real LLM steps where they help (summaries, drafts, triage) and boring reliable code everywhere else.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================== HOW IT WORKS ========================= -->
+  <section id="how" class="bg-slate-50 py-16 dark:bg-slate-900/50">
+    <div class="mx-auto max-w-6xl px-6">
+      <h2 class="mb-12 text-center text-3xl font-extrabold">How it works</h2>
+      <ol class="grid gap-8 md:grid-cols-3">
+        <li class="relative rounded-2xl bg-white p-8 dark:bg-slate-900">
+          <span class="mb-4 inline-flex h-10 w-10 items-center justify-center rounded-full bg-brand-600 font-bold text-white">1</span>
+          <h3 class="mb-2 text-xl font-bold">Describe your workflow</h3>
+          <p class="text-slate-600 dark:text-slate-400">Pay, then answer 4 short questions about the manual process you want gone.</p>
+        </li>
+        <li class="relative rounded-2xl bg-white p-8 dark:bg-slate-900">
+          <span class="mb-4 inline-flex h-10 w-10 items-center justify-center rounded-full bg-brand-600 font-bold text-white">2</span>
+          <h3 class="mb-2 text-xl font-bold">We build it</h3>
+          <p class="text-slate-600 dark:text-slate-400">Our automation lab designs, builds and tests your n8n workflow within 24-48 hours.</p>
+        </li>
+        <li class="relative rounded-2xl bg-white p-8 dark:bg-slate-900">
+          <span class="mb-4 inline-flex h-10 w-10 items-center justify-center rounded-full bg-brand-600 font-bold text-white">3</span>
+          <h3 class="mb-2 text-xl font-bold">Import &amp; run</h3>
+          <p class="text-slate-600 dark:text-slate-400">You receive the workflow file plus setup instructions. Import into your n8n and it's live.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============================= PRICING =========================== -->
+  <section id="pricing" class="mx-auto max-w-6xl px-6 py-20">
+    <h2 class="mb-12 text-center text-3xl font-extrabold">Simple pricing</h2>
+    <div class="mx-auto max-w-md rounded-3xl border-2 border-brand-600 p-10 text-center shadow-xl shadow-brand-600/10">
+      <p class="text-sm font-semibold uppercase tracking-widest text-brand-600">Custom n8n Automation</p>
+      <p class="mt-4 text-5xl font-extrabold">$249<span class="text-lg font-medium text-slate-500"> one-time</span></p>
+      <ul class="mt-6 space-y-3 text-left text-slate-600 dark:text-slate-400">
+        <li>✅ One custom workflow (up to 15 nodes)</li>
+        <li>✅ 24-48h delivery</li>
+        <li>✅ Setup + import instructions</li>
+        <li>✅ One revision round included</li>
+        <li>✅ You own the workflow — forever</li>
+      </ul>
+      <!-- Replace href with your real Stripe Payment Link -->
+      <a href="https://buy.stripe.com/test_8x2dRa3nX9QA7yd2g8e3e00"
+         class="mt-8 block rounded-xl bg-brand-600 px-8 py-4 text-lg font-semibold text-white transition hover:bg-brand-700">
+        Buy now — $249
+      </a>
+      <p class="mt-4 text-sm text-slate-500">Prefer installments? 2 × $125 available — just ask after checkout.</p>
+    </div>
+  </section>
+
+  <!-- ========================== TESTIMONIALS ========================= -->
+  <section class="bg-slate-50 py-16 dark:bg-slate-900/50">
+    <div class="mx-auto max-w-6xl px-6">
+      <h2 class="mb-12 text-center text-3xl font-extrabold">What clients say</h2>
+      <div class="grid gap-8 md:grid-cols-3">
+        <blockquote class="rounded-2xl bg-white p-8 dark:bg-slate-900">
+          <p class="text-slate-600 dark:text-slate-400">"Placeholder testimonial — the invoicing workflow saved me ~5 hours a week."</p>
+          <footer class="mt-4 font-semibold">— Early client, e-commerce</footer>
+        </blockquote>
+        <blockquote class="rounded-2xl bg-white p-8 dark:bg-slate-900">
+          <p class="text-slate-600 dark:text-slate-400">"Placeholder testimonial — lead triage now runs while I sleep."</p>
+          <footer class="mt-4 font-semibold">— Early client, agency</footer>
+        </blockquote>
+        <blockquote class="rounded-2xl bg-white p-8 dark:bg-slate-900">
+          <p class="text-slate-600 dark:text-slate-400">"Placeholder testimonial — imported the JSON and it just worked."</p>
+          <footer class="mt-4 font-semibold">— Early client, SaaS</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================== FAQ ============================= -->
+  <section class="mx-auto max-w-3xl px-6 py-20">
+    <h2 class="mb-10 text-center text-3xl font-extrabold">FAQ</h2>
+    <div class="space-y-4">
+      <details class="rounded-xl border border-slate-200 p-6 dark:border-slate-800">
+        <summary class="cursor-pointer font-semibold">Do I need my own n8n instance?</summary>
+        <p class="mt-3 text-slate-600 dark:text-slate-400">Yes — a free self-hosted n8n (Docker) or an n8n Cloud account. We include a one-command Docker setup.</p>
+      </details>
+      <details class="rounded-xl border border-slate-200 p-6 dark:border-slate-800">
+        <summary class="cursor-pointer font-semibold">What if my workflow is too complex?</summary>
+        <p class="mt-3 text-slate-600 dark:text-slate-400">If it needs more than ~15 nodes we'll quote you before building. If we can't deliver, you get a full refund.</p>
+      </details>
+      <details class="rounded-xl border border-slate-200 p-6 dark:border-slate-800">
+        <summary class="cursor-pointer font-semibold">Do you promise revenue or ROI?</summary>
+        <p class="mt-3 text-slate-600 dark:text-slate-400">No. We promise a working automation built to your spec in 24-48h. Results depend on your business.</p>
+      </details>
+      <details class="rounded-xl border border-slate-200 p-6 dark:border-slate-800">
+        <summary class="cursor-pointer font-semibold">Who owns the workflow?</summary>
+        <p class="mt-3 text-slate-600 dark:text-slate-400">You do. You receive the exportable n8n JSON — modify, share or resell it as you wish.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ========================== EMAIL CAPTURE ======================== -->
+  <section class="bg-brand-900 py-16 text-white">
+    <div class="mx-auto max-w-xl px-6 text-center">
+      <h2 class="text-2xl font-extrabold">Not ready yet?</h2>
+      <p class="mt-2 text-brand-50/80">Get one automation idea for your business, free, no spam.</p>
+      <form class="mt-6 flex flex-col gap-3 sm:flex-row" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Thanks! Check your inbox';">
+        <input type="email" required placeholder="you@company.com"
+               class="w-full rounded-xl border-0 px-5 py-4 text-slate-900 focus:ring-2 focus:ring-brand-600" />
+        <button class="rounded-xl bg-white px-6 py-4 font-semibold text-brand-900 transition hover:bg-slate-100">Send it</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="mx-auto max-w-6xl px-6 py-10 text-center text-sm text-slate-500">
+    © <span id="y"></span> Septwon · AI Automation Lab — Built with n8n + AI. You own the workflow.
+    <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+  </footer>
+</body>
+</html>
